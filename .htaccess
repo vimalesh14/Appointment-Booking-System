@@ -1,0 +1,6 @@
+Options -Indexes
+DirectoryIndex index.php
+RedirectMatch 404 "(^|/)\."
+<FilesMatch "^(\.|README\.md$)">
+    Require all denied
+</FilesMatch>
